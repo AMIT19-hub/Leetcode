@@ -1,5 +1,11 @@
 class Solution {
     public int bulbSwitch(int n) {
-        return (int) Math.sqrt(n);
+        int i = 0;
+
+        while (i * i <= n) {
+            i++;
+        }
+
+        return i - 1;
     }
 }
